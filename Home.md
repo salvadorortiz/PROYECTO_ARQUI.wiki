@@ -45,7 +45,7 @@ MOV DX,OFFSET TEXTO ; Mover a DX el desplazamiento ó  posición de la variable 
 ###INT 21H
 Interrupción del DOS.
 
-	###### Función 09H
+###### Función 09H
 
 Esta función despliega los caracteres, uno a uno, desde la dirección indicada en el registro DS:DX hasta encontrar un caracter $, que es interpretado como el final de la cadena.
 
